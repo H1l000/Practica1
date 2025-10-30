@@ -1,1 +1,2 @@
 Este es el segundo archivo del proyecto
+Agregando una línea nueva al archivo2
